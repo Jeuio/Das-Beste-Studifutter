@@ -3,8 +3,28 @@
 <head>
     <meta charset="UTF-8">
     <title>Das Beste Studifutter</title>
+    <link rel="stylesheet" href="index.css">
 </head>
 <body>
-    <p>Hier gibt es lecker yum yum Schnitzel und co :D</p>
+    <div id="menuDiv">
+        <div id="mensaSelectionDiv">
+            <p>Ausgewählte Mensa</p>
+            <button id="mensaSelectionButton">Hauptmensa</button>
+        </div>
+
+        <div id="menuButtonsDiv">
+            <button class="menuButton" id="filterButton">Filter</button>
+            <button class="menuButton" id="settingsButton">Settings</button>
+            <button class="menuButton" id="favoritesButton">Favorites</button>
+            <button class="menuButton" id="help">Help</button>
+        </div>
+    </div>
+
+    <div id="content">
+        <h1>Essensplan</h1>
+        <div id="scrollView">
+
+        </div>
+    </div>
 </body>
 </html>

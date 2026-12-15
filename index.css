@@ -1,0 +1,39 @@
+
+body {
+    background-color: darkolivegreen;
+}
+
+#menuDiv {
+
+    background-color: lightblue;
+    padding: 20px;
+
+    #mensaSelectionDiv {
+        display: inline-block;
+
+        #mensaSelectionButton {
+            background-color: darkgray;
+            width: 300px;
+            height: 100px;
+        }
+    }
+
+    #menuButtonsDiv {
+        display: inline-block;
+
+        .menuButton {
+            background-color: darkgray;
+            width: 100px;
+            height: 100px;
+        }
+
+        .menuButton:active {
+            background-color: lightgray;
+        }
+    }
+}
+
+#content {
+    background-color: lightgray;
+
+}
