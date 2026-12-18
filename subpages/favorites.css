@@ -1,0 +1,82 @@
+body {
+    background-color: darkolivegreen;
+}
+#content {
+    padding: 20px;
+}
+#menuDiv {
+    background-color: lightblue;
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    position: relative;
+
+}
+
+#menuDiv h1 {
+    text-align: center;
+    flex: 1;
+    margin: 0;
+}
+
+.back-button {
+    background-color: darkgray;
+    padding: 10px 20px;
+    color: black;
+    text-decoration: none;
+    border-radius: 5px;
+    position: absolute;
+    border: 2px solid black;
+}
+.back-button {
+    background-color: lightgray;
+}
+
+#favoritesGrid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    padding: 30px;
+}
+
+.food-card {
+    background-color: wheat;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+.food-image {
+    background-color: lightgray;
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.favorite-button {
+    background: none;
+    border: none;
+    color: darkgray;
+    font-size: 25px;
+    cursor: pointer;
+}
+.add-card {
+    background-color: transparent;
+    border: 2px dashed wheat;
+    border-radius: 12px;
+    width: 100%;
+    height: 350px;
+    box-sizing: border-box;
+    color: wheat;
+    font-size: 16px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    
+}
+.add-card span {
+    font-size: 100px;
+}

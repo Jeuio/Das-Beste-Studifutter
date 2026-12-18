@@ -3,8 +3,44 @@
 <head>
     <meta charset="UTF-8">
     <title>Favorites</title>
+
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="favorites.css">
 </head>
 <body>
 
+    <div id="menuDiv">
+        <button class="back-button" 
+                onclick="window.location.href='../index.html'">
+            Back
+        </button>
+        <h1>My Favorites 🌟</h1>
+    </div>
+
+    <div id="favoritesGrid">
+        <div class="food-card">
+            <div class="food-image">Food image</div>
+            <h2>Veganes Schnitzel</h2>
+            <p>€4.00</p>
+            <button class="favorite-button">♥</button>
+        </div>
+        <div class="food-card">
+            <div class="food-image">Food image</div>
+            <h2>Krautsalat Verde</h2>
+            <p>€0.75</p>
+            <button class="favorite-button">♥</button>
+        </div>
+        <div class="food-card">
+            <div class="food-image">Food image</div>
+            <h2>Hausgemachte Pasta</h2>
+            <p>€2.00</p>
+            <button class="favorite-button">♥</button>
+        </div>
+
+        <button class="add-card">
+            <span>+</span>
+            Add Favorite
+        </button>
+    </div>
 </body>
 </html>
