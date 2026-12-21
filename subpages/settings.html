@@ -2,9 +2,43 @@
 <html lang="de">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Settings</title>
+    <link rel="stylesheet" href="../index.css">
+    <link rel="stylesheet" href="settings.css">
 </head>
 <body>
+
+    <header id="menuDiv">
+        <a class="backButton" href="../index.html">Zurück</a>
+        <h1>Settings</h1>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Preisgruppe</h2>
+
+            <div class="options">
+                <label class="option">
+                    Student
+                    <input type="radio" name="preisgruppe" value="student" checked>
+                </label>
+
+                <label class="option">
+                    Mitarbeiter
+                    <input type="radio" name="preisgruppe" value="mitarbeiter">
+                </label>
+
+                <label class="option">
+                    Gast
+                    <input type="radio" name="preisgruppe" value="gast">
+                </label>
+            </div>
+        </section>
+
+
+    </main>
 
 </body>
 </html>
